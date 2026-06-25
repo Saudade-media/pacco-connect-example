@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+public/app.js
+public/app.js.map
+
+# local config & noise
+.env
+*.log
+.DS_Store
